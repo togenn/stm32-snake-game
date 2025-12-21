@@ -1,0 +1,2 @@
+../Core/Src/battery.cpp:12:14:float readAdcVoltage()	2
+../Core/Src/battery.cpp:27:14:BatteryLevel getBatteryLevel()	4

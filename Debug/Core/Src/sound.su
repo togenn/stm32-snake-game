@@ -1,0 +1,5 @@
+../Core/Src/sound.cpp:15:13:void playTone(uint32_t, uint32_t)	24	static
+../Core/Src/sound.cpp:31:6:void soundUpdate()	8	static
+../Core/Src/sound.cpp:39:6:void soundMove()	8	static
+../Core/Src/sound.cpp:44:6:void soundEat()	8	static
+../Core/Src/sound.cpp:49:6:void soundGameOver()	8	static

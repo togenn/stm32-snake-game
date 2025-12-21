@@ -1,0 +1,14 @@
+../Core/Src/display.cpp:23:13:void LCD_Reset()	8	static
+../Core/Src/display.cpp:34:1:Display::Display(SPI_HandleTypeDef*)	24	static
+../Core/Src/display.cpp:45:6:void Display::registerIO()	56	static
+../Core/Src/display.cpp:62:9:static int32_t Display::ioInit()	4	static
+../Core/Src/display.cpp:63:9:static int32_t Display::ioDeInit()	4	static
+../Core/Src/display.cpp:64:9:static int32_t Display::ioGetTick()	8	static
+../Core/Src/display.cpp:66:9:static int32_t Display::ioSendData(uint8_t*, uint32_t)	24	static
+../Core/Src/display.cpp:78:9:static int32_t Display::ioWriteReg(uint8_t, uint8_t*, uint32_t)	24	static
+../Core/Src/display.cpp:97:6:void Display::clear(uint16_t)	32	static
+../Core/Src/display.cpp:102:6:void Display::drawPixel(uint16_t, uint16_t, uint16_t)	32	static
+../Core/Src/display.cpp:107:6:void Display::fillRect(uint16_t, uint16_t, uint16_t, uint16_t, uint16_t)	48	static
+../Core/Src/display.cpp:112:6:void Display::drawRect(uint16_t, uint16_t, uint16_t, uint16_t, uint16_t)	40	static
+../Core/Src/display.cpp:120:6:void Display::drawLineH(uint16_t, uint16_t, uint16_t, uint16_t)	40	static
+../Core/Src/display.cpp:125:6:void Display::drawLineV(uint16_t, uint16_t, uint16_t, uint16_t)	40	static

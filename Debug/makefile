@@ -84,8 +84,8 @@ all: main-build
 main-build: snake_game2.elf secondary-outputs
 
 # Tool invocations
-snake_game2.elf snake_game2.map: $(OBJS) $(USER_OBJS) C:\Users\Toni\Documents\snake_game2\STM32F401RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-g++ -o "snake_game2.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\Toni\Documents\snake_game2\STM32F401RETX_FLASH.ld" -Wl,-Map="snake_game2.map" -Wl,--gc-sections -static -u _printf_float --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -lstdc++ -lsupc++ -Wl,--end-group
+snake_game2.elf snake_game2.map: $(OBJS) $(USER_OBJS) C:\Users\peral\Documents\stm32-snake-game\STM32F401RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-g++ -o "snake_game2.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\peral\Documents\stm32-snake-game\STM32F401RETX_FLASH.ld" -Wl,-Map="snake_game2.map" -Wl,--gc-sections -static -u _printf_float --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -lstdc++ -lsupc++ -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

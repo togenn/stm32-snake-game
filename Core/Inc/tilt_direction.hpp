@@ -8,7 +8,7 @@
 #ifndef INC_TILT_DIRECTION_HPP_
 #define INC_TILT_DIRECTION_HPP_
 
-enum class tiltDirection {
+enum class TiltDirection {
     TILT_NONE = 0,
     TILT_FRONT,
     TILT_BACK,
@@ -16,10 +16,9 @@ enum class tiltDirection {
     TILT_RIGHT
 };
 
-void init_mpu6050();
+void initMPU6050();
 TiltDirection getTiltDirection();
-
-
+void printTiltDirection();
 
 
 #endif /* INC_TILT_DIRECTION_HPP_ */
